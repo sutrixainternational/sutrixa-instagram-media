@@ -285,4 +285,4 @@ Median of the 11 counted (5-21 Nov): **190** views (last week 135 over 26 Oct-12
 - Hook score never predicted performance. Human/character voices beat Kokoro TTS.
 
 ### Decisions
-- No new weights, presets, plan, engage list or carousel this run: the task's own end condition (after 24 Nov) applies. presets.md weights stay as of 22 Nov. The weekly scheduled task is switched off.
+- No new weights, presets, plan, engage list or carousel this run: the task's own end condition (after 24 Nov) applies. presets.md weights stay as of 22 Nov. Turning the weekly scheduled task off was blocked by permissions this run; the owner needs to switch it off (it stays enabled and next fires 6 Dec).
