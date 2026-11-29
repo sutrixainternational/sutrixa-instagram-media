@@ -267,3 +267,22 @@ Median of the 11 counted (5-21 Nov): **190** views (last week 135 over 26 Oct-12
 - **Carousel:** "How long does one order take?" 10 slides on branch c/2026-11-22 (caption READY; ig-human 75.9 caption / 65.7 slides; no product pricing; the 8 min × 30 tables figure is a labelled example).
 - **ig-repurpose:** skipped, no long asset shared.
 - **Next review falls after 24 Nov**, so per the scheduled task it sends a final summary and stops.
+
+## Final summary, 29 Nov 2026 (target date 24 Nov has passed; the weekly review stops here)
+
+### Numbers (vidIQ owner insights, pulled 29 Nov, free; Instagram's own figures, nothing rounded up)
+- Followers: **36**. Last week (22 Nov): **37**. Change: **-1**.
+- Target was 100,000 by 24 Nov. **Not met.** Gap: **99,964**. Net gain over the month of reviews (25 Oct to 29 Nov): about +32.
+- Account 22-29 Nov: reach **386** (last week 3,402), views **550** (3,988), profile visits **18** (38), content interactions **29** (79). The drop follows the posting stop: only 2 Reels this week, both on 23 Nov, nothing 24-29 Nov.
+- This week's Reels (lifetime): Family v2 "Papa, kab pahunchenge?" (flat 2D, Hindi, 28s) **288** views, 8.2s watch, 29.3% watched, skip 45.1%, 3 shares, 0 saves. Family v1 (flat 2D, Hindi, 45s) **142** views, 6.4s, 14.1%, skip 63.5%, 2 shares.
+- Best Reels of the whole run: EP12 "Pay him for 16 hours?" **1,571**, EP7 "10 table, 1 waiter" **1,563**, EP5 "paneer kahaan gaya?" **1,366**. All story preset, kitchen/floor/wage problem with a number in the first second, 40s.
+- Worst counted: 7 Nov tips "Don't bill hotel dinners at 5%" 138 views, skip 85.8% (but 9 shares, the most on the account).
+- 0 comments on every Reel, all month.
+
+### What the month showed
+- The story preset (Bablu's Hotel) produced every breakout; story Reels were bimodal (~1,400-1,600 or ~150-250 views). Physical loss + number + kitchen/floor scene = 3 of 3 breakouts; desk/phone/paper openers = 0 of 5.
+- Reach did not turn into follows: ~4,500 accounts reached by the 3 breakouts, single-digit follower gains. Profile stayed at 57/100 with fixes unapplied (no pinned posts, agency bio, no Stories/highlights). No carousel was ever posted.
+- Hook score never predicted performance. Human/character voices beat Kokoro TTS.
+
+### Decisions
+- No new weights, presets, plan, engage list or carousel this run: the task's own end condition (after 24 Nov) applies. presets.md weights stay as of 22 Nov. The weekly scheduled task is switched off.
