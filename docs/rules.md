@@ -1,3 +1,5 @@
+> **30 Nov 2026 (scheduled hourly run):** approval still ended (24 Nov), no extension found. No Reel, post-mortem or owner pack. Owner reminded once today (suggested disabling the task or extending). Later runs today: do nothing.
+
 > **29 Nov 2026 (scheduled hourly run):** approval still ended (24 Nov), no extension found. No Reel, post-mortem or owner pack. Owner reminded once today. Later runs today: do nothing.
 
 > **28 Nov 2026 (scheduled hourly run):** approval still ended (24 Nov), no extension found. No Reel, post-mortem or owner pack. Owner reminded once today. Later runs today: do nothing.
