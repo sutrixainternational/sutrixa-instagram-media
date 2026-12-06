@@ -286,3 +286,8 @@ Median of the 11 counted (5-21 Nov): **190** views (last week 135 over 26 Oct-12
 
 ### Decisions
 - No new weights, presets, plan, engage list or carousel this run: the task's own end condition (after 24 Nov) applies. presets.md weights stay as of 22 Nov. Turning the weekly scheduled task off was blocked by permissions this run; the owner needs to switch it off (it stays enabled and next fires 6 Dec).
+
+## 6 Dec 2026 (last weekly run)
+- vidIQ could not return numbers: the Instagram connection has expired or been revoked. Last confirmed count stays **36 followers (29 Nov)**. Target of 100,000 by 24 Nov was not met.
+- The weekly growth review scheduled task was switched off this run, as its own stop rule says. No more weekly reviews will run.
+- The daily Reel scheduled task is still on. It fires every hour from 6:47 to 11:47 PM IST and only sends the owner a "month over" message. Only the owner can switch it off.
